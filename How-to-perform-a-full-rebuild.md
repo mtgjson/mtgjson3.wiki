@@ -7,7 +7,7 @@
 2.  Build all gatherer sets:
 
     ```sh
-    node build/buildSets allsets
+    node build/buildSet allsets
     ```
 
 3.  Build all MagicCards.info sets:
