@@ -16,6 +16,12 @@
     node build/importMCISet mcisets
     ```
 
+4.  Build all foreign language json files:
+
+    ```sh
+    node build/buildLang all allsets
+    ```
+
 # Common problems
 
 A lot of errors are caused by faulty downloads. The first thing that you
